@@ -23,10 +23,11 @@ Going back to the idea of a personal printing press, the printing press needs pr
 A walkthrough of the process can be viewed here: https://youtu.be/8SQJrEwJ27E
 
 ### Issuance
-Once an artist loads their personal printing press with their printing plates (product definition) it is time to publish their product.  But what are they publishing?  They are publishing a set of licenses known as an _issuance_.  An issuance is one or more licenses to a work created by an artist.  When a product definition is loaded into an artist's personal printing press and they hit the publish button, the following significant activities occur:
+Once an artist loads their personal printing press with their printing plates (product definition) it is time to publish their product.  But what are they publishing?  They are publishing a set of licenses known as an _issuance_.  An issuance is one or more licenses to a work created by an artist that are subsequently made available for sale on starbeam.one's publishing sysstem.  When a product definition is loaded into an artist's personal printing press and they hit the publish button, the following significant activities occur:
 
 1. Licenses get generated and numbered. Each issuance contains a set of licenses that are to be issued.  These get created and saved to the database.  They then get numbered based on their created index (unique database number).
 2. Content is generated.  Each license gets its own generated website that is associated with it.  The user account that possesses this license is allowed to view that content.
+3. A storefront is created for the issuance to display the current license for sale.  Only one license at a time is available for sale, starting with the first and moving through to the last.  This is a first-come-first-served model.
 
 ### Content Generation
 Each license (below) gets its own generated website which is defined by the product definition (above) as defined by the artist.  The website is stored in Azure and can only be viewed by the account that possesses that license.  In a way, the license acts as a key that allows the holding account owner to view that content.  Each created license gets its own website.  If there are 100 licenses issued in an issuance, then there are 100 websites that are generated and sent to the cloud for storage and subsequent access.
@@ -38,6 +39,12 @@ For the starbeam.one alpha, there are two activities that a license allows:
 
 1. View the associated content generated for the license (this occurs during the issuance process)
 2. Resell the license on [our provided secondary market](https://alpha.starbeam.one/market/listings)
+
+### Storefront
+
+Storefront is the location where an issuance is sold.  It is provided to the artist by the starbeam.one publishing process when a publishing occurs and an issuance is created.  A website is created for the issuance and prospective collectors can visit to learn of pertinent information and to make a purchase.
+
+Example: [The very first storefront ever created on starbeam.one](https://alpha.starbeam.one/market/products/8ab03271-8f6d-4642-67a9-08da488dc993)
 
 ### Waves
 
