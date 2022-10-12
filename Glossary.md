@@ -1,3 +1,5 @@
+-- by [Mike-E-angelo](https://github.com/Mike-E-angelo)
+
 starbeam.one is the name of a starship.  It's actually `starbeam-1`.  It's the first of several in a fleet of starships (`starbeam-1`, `starbeam-2`, `starbeam-3`), and there's a whole universe behind the ships and their mission.
 
 The challenge, of course, is that for the past three years it's only been me behind this product so I can only get so much done with one person.  Functionality is the primary goal, general world-building is secondary. Nonetheless, world-building is still a focus and desired quality of this project, and now that we're building a community around it -- especially with other creatives, which I am more than elated to finally connect with -- maybe we'll start fleshing this out in earnest.
@@ -6,7 +8,7 @@ As such, there are a few terms in this world that seems foreign -- because it's 
 
 ### Flare
 
-The most often term you'll hear or see with starbeam.one is Flare.  What the heck is Flare?  It's the name of the digital currency used on the starbeam-1 starship.  Why don't we just call it a dollar?  Because it's world-building!  Besides, it's a digital dollar anyways, stored on a proprietary internal ledger in starbeam.one.  So why not have a little fun with it?  Flare because the flares of the sun, or the flare of the star.  Some flare for [your flair](https://www.youtube.com/watch?v=F7SNEdjftno) (Mike Judge association cemented it for me).
+The most often term you'll hear or see with starbeam.one is Flare.  What the heck is Flare?  It's the name of the digital currency used on the starbeam-1 starship.  Why don't we just call it a dollar?  Because it's world-building!  Does a dollar belong on a starship?  Besides, it's a digital dollar anyways, stored on a proprietary internal ledger in starbeam.one.  So why not have a little fun with it?  It's a "Flare" because the flares of the sun, or the flare of the star.  Some flare for [your flair](https://www.youtube.com/watch?v=F7SNEdjftno) (that's right, a [Mike Judge](https://en.wikipedia.org/wiki/Mike_Judge) association cemented it for me, deal with it).
 
 ### Publishing System (Model)
 starbeam.one uses a publishing model.  What does that mean?  The focus is on higher quantity and lower prices.  This is the inverse of a typical cryptocurrency-based solution which is higher prices and lower quantity.  Why the difference?  In a word: efficiency.  starbeam.one does not use a blockchain so there is no need to spend energy (or time) solving a riddle to verify a transaction.  That means many more operations and scale.
