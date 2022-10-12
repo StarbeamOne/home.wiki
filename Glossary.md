@@ -61,4 +61,10 @@ And so on, you can also use letters:
 - Wave D is 1000
 - Wave E is 10000
 
-Example: you release 75 licenses, so that's a Wave C release as that last license (75) falls in Wave C.  Picking arbitrary license 35/75 (35 out of 75) is also Wave C.  License 7/75 is wave B, and 1/75 is Wave A.
+As a way to describe a set of licenses, Waves can be used to denote the "strength" (size) of an issuance, but also the location of a license within an issuance.
+
+Examples: 
+- You release 75 licenses, so that's a Wave C release as that last license (75) falls in Wave C
+- Picking arbitrary license 35/75 (35 out of 75) is also Wave C
+- License 7/75 is Wave B
+- 1/75 is Wave A
