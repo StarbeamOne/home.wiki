@@ -8,8 +8,34 @@ As such, there are a few terms in this world that seems foreign -- because it's 
 
 The most often term you'll hear or see with starbeam.one is Flare.  What the heck is Flare?  It's the name of the digital currency used on the starbeam-1 starship.  Why don't we just call it a dollar?  Because it's world-building!  Besides, it's a digital dollar anyways, stored on a proprietary internal ledger in starbeam.one.  So why not have a little fun with it?  Flare because the flares of the sun, or the flare of the star.  Some flare for [your flair](https://www.youtube.com/watch?v=F7SNEdjftno) (Mike Judge association cemented it for me).
 
-### Issuance
+### Publishing System (Model)
+starbeam.one uses a publishing model.  What does that mean?  The focus is on higher quantity and lower prices.  This is the inverse of a typical cryptocurrency-based solution which is higher prices and lower quantity.  Why the difference?  In a word: efficiency.  starbeam.one does not use a blockchain so there is no need to spend energy (or time) solving a riddle to verify a transaction.  That means many more operations and scale.
 
+That doesn't mean it's incompatible with cryptocurrency-based solutions, it just means it's different.  Cryptocurrency-based solutions can be seen as an art gallery model (few pieces, higher prices) and starbeam.one can be seen as a publishing model (many, lower prices.
+
+With starbeam.one, every artist is given their own personal printing press and they are able to issue as many licenses (below) to their works as they can prove that they can sell.  Every artist starts out as an A-wave creator, which means they can issue (and sell) one license per product.  They can have as many products as they would like available at any given time (there may be a limit imposed on this at some point), but each of those products can only have one license available for sell.  Once one of those licenses sell, they have proven themselves capable of selling that license and their total allowed amount to sell increases.
+
+### Product Definition
+Going back to the idea of a personal printing press, the printing press needs printing plates loaded into it so it knows what to print.  Printing plates define exactly the content that is going to printed and what it looks like.  In starbeam.one, those printing plates are known as _product definitions_ and are the first thing an artist uses to create an issuance (next) of licenses (after that).
+
+A walkthrough of the process can be viewed here: https://youtu.be/8SQJrEwJ27E
+
+### Issuance
+Once an artist loads their personal printing press with their printing plates (product definition) it is time to publish their product.  But what are they publishing?  They are publishing a set of licenses known as an _issuance_.  An issuance is one or more licenses to a work created by an artist.  When a product definition is loaded into an artist's personal printing press and they hit the publish button, the following significant activities occur:
+
+1. Licenses get generated and numbered. Each issuance contains a set of licenses that are to be issued.  These get created and saved to the database.  They then get numbered based on their created index (unique database number).
+2. Content is generated.  Each license gets its own generated website that is associated with it.  The user account that possesses this license is allowed to view that content.
+
+### Content Generation
+Each license (below) gets its own generated website which is defined by the product definition (above) as defined by the artist.  The website is stored in Azure and can only be viewed by the account that possesses that license.  In a way, the license acts as a key that allows the holding account owner to view that content.  Each created license gets its own website.  If there are 100 licenses issued in an issuance, then there are 100 websites that are generated and sent to the cloud for storage and subsequent access.
+
+### License
+_License_ is the product of starbeam.one.  It is the "thing" that is sold by artists and purchased by collectors.  It is also the "thing" that is further resold and exchanged hands on [our provided secondary market](https://alpha.starbeam.one/market/listings).  "License" also historically implies legal connotations, although that is not a focus with starbeam.one.  For starbeam.one's purposes, a license can be seen as a key that allows the account that possesses it to perform certain activities.
+
+For the starbeam.one alpha, there are two activities that a license allows:
+
+1. View the associated content generated for the license (this occurs during the issuance process)
+2. Resell the license on [our provided secondary market](https://alpha.starbeam.one/market/listings)
 
 ### Waves
 
