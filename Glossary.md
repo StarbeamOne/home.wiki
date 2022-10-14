@@ -10,6 +10,13 @@ As such, there are a few terms in this world that seems foreign -- because it's 
 
 The most often term you'll hear or see with starbeam.one is Flare.  What the heck is Flare?  It's the name of the digital currency used on the starbeam-1 starship.  Why don't we just call it a dollar?  Because it's world-building!  Does a dollar belong on a starship?  Besides, it's a digital dollar anyways, stored on a proprietary internal ledger in starbeam.one.  So why not have a little fun with it?  It's a "Flare" because the flares of the sun, or the flare of the star.  Some flare for [your flair](https://www.youtube.com/watch?v=F7SNEdjftno) (that's right, a [Mike Judge](https://en.wikipedia.org/wiki/Mike_Judge) association cemented it for me, deal with it).
 
+#### _How Do I Get Flares_?
+
+Flares are acquired two ways:
+
+1. Selling digital licenses.  As an artist, you can produce digital licenses to your works of art and sell them on the primary market.  Upon sale your account will be credited with Flare
+2. Purchasing the Flares directly.  As a collector, [you can purchase Flares directly here](https://alpha.starbeam.one/purchase).  Upon purchase, Flare will be deposited into your account and you can then purchase digital licenses available on either primary or secondary markets.
+
 ### Primary Market
 The _primary market_ is where sales directly from artists to collectors occur.  Artists publish issuances of licenses (found below) via provide storefront (also below) and collectors buy these licenses on the primary market.
 
