@@ -15,7 +15,7 @@ The most often term you'll hear or see with starbeam.one is Flare.  What the hec
 Flares are acquired two ways:
 
 1. Selling digital licenses.  As an artist, you can produce digital licenses to your works of art and sell them on the primary market.  Upon sale your account will be credited with Flare
-2. Purchasing the Flares directly.  As a collector, [you can purchase Flares directly here](https://alpha.starbeam.one/purchase).  Upon purchase, Flare will be deposited into your account and you can then purchase digital licenses available on either primary or secondary markets.
+2. Purchasing the Flares directly.  As a collector, [you can purchase Flares directly here](https://alpha.starbeam.one/purchase).  Upon purchase, the Flares will be deposited into your account and you can then purchase digital licenses available on either primary or secondary markets.
 
 ### Primary Market
 The _primary market_ is where sales directly from artists to collectors occur.  Artists publish issuances of licenses (found below) via provide storefront (also below) and collectors buy these licenses on the primary market.
