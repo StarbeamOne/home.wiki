@@ -1,6 +1,6 @@
 ### Concerns
 
-Concerned?  Concerned?  What's there to be concerned about?  Except you toiling away for the rest of your life, not being accepted or wanted by anyone, or your art rejected by any and all you care to share it with?
+Concerns?  Concerned?  What's there to be concerned about?  Except you toiling away for the rest of your life, not being accepted or wanted by anyone, or your art rejected by any and all you care to share it with?
 
 There's no concern here.
 
@@ -26,9 +26,9 @@ With each "chant" we want to inform our followers of:
 
 Here are a few examples of some chants:
 
-https://twitter.com/imAIgin/status/1581366801056772096
-https://twitter.com/mutapimu/status/1581362782431166465
-https://twitter.com/Mike_E_angelo/status/1581574735191998464
+- https://twitter.com/imAIgin/status/1581366801056772096
+- https://twitter.com/mutapimu/status/1581362782431166465
+- https://twitter.com/Mike_E_angelo/status/1581574735191998464
 
 The best way to start a chant is to Quote Tweet an issuance announcement made by the @StarbeamOne Twitter handle.  You can also schedule a chant that points to your publisher marketplace profile page.  
 
@@ -59,23 +59,23 @@ Like my #AIArt? Support me as an #artist and purchase my work on @StarbeamOne.  
 ```
 Thank you all for all your likes and retweets.  If you want to support me as an #artist, consider buying my products on @StarbeamOne, where I get 100% of proceeds on #sale and 10-90% in royalties on #resale.
 
-<include marketplace profile>
+<marketplace_storefront_url>
 ```
 
 ```
 Thank you to all my followers for your support.  If you want to support me, please buy a product (or two!) on @StarbeamOne, where I get 100% of proceeds on #sale and royalties on #resale.
 
-<include marketplace profile>
+<marketplace_storefront_url>
 ```
 
 ```
 Did you know I am selling products every day on @StarbeamOne?  If you want to support me, buy a product or two.  I get 100% of the proceeds and royalties on resales. 
 
-<include marketplace profile>
+<marketplace_storefront_url>
 ```
 
 ```
 I really appreciate your support for my efforts on here.  Did you want to support me financially?  You can buy a product (or two!) on @StarbeamOne and do exactly that.  I get 100% of the #sale and royalties on #resale.  Thank you for your consideration!
 
-<include marketplace profile>
+<marketplace_storefront_url>
 ```
