@@ -6,6 +6,10 @@ The challenge, of course, is that for the past three years it's only been me beh
 
 As such, there are a few terms in this world that seems foreign -- because it's a different world indeed.  This document attempts to capture these terms in a central location so you can refer to them and know what the heck we mean when we're using them on the site and [in Discord](https://discord.gg/MFubTNt4Ph).
 
+### Resalable Digital License (RDL -- Pronounced "Real Deal")
+
+A _Resalable Digital License_ is the centralized (non-blockchain) equivalent of non-fungible token (NFTs).  As there isn't a "fungible token" to starbeam.one (or any centralized system), there is no _non-_ version (ah, negation) of it to be had.  Thus, we simplify things here a bit and call them more succinctly what they are: resalable digital licenses.
+
 ### Flare
 
 The most often term you'll hear or see with starbeam.one is Flare.  What the heck is Flare?  It's the name of the digital currency used on the starbeam-1 starship.  Why don't we just call it a dollar?  Because it's world-building!  Does a dollar belong on a starship?  Besides, it's a digital dollar anyways, stored on a proprietary internal ledger in starbeam.one.  So why not have a little fun with it?  It's a "Flare" because the flares of the sun, or the flare of the star.  Some flare for [your flair](https://www.youtube.com/watch?v=F7SNEdjftno) (that's right, a [Mike Judge](https://en.wikipedia.org/wiki/Mike_Judge) association cemented it for me, deal with it).
