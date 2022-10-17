@@ -6,9 +6,9 @@ The challenge, of course, is that for the past three years it's only been me beh
 
 As such, there are a few terms in this world that seems foreign -- because it's a different world indeed.  This document attempts to capture these terms in a central location so you can refer to them and know what the heck we mean when we're using them on the site and [in Discord](https://discord.gg/MFubTNt4Ph).
 
-### Resalable Digital License (RDL -- Pronounced "Real Deal")
+### Resalable Digital License (RDL)
 
-A _Resalable Digital License_ is the centralized (non-blockchain) equivalent of non-fungible token (NFTs).  As there isn't a "fungible token" to starbeam.one (or any centralized system), there is no _non-_ version (ah, negation) of it to be had.  Thus, we simplify things here a bit and call them more succinctly what they are: resalable digital licenses.
+A _Resalable Digital License_ (RDL -- pronounced "Real Deal") is the centralized (non-blockchain) equivalent of non-fungible token (NFTs).  As there isn't a "fungible token" to starbeam.one (or any centralized system), there is no _non-_ version (ah, negation) of it to be had.  Thus, we simplify things here a bit and call them more succinctly what they are: resalable digital licenses.
 
 ### Flare
 
