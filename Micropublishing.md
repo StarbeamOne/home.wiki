@@ -43,6 +43,48 @@ What this means is that you:
 2. **Once** per day, you create **one** product that is used to generate money for you, and you sell it on starbeam.one.  This is your _exclusive content_ that can only be purchased/seen by those that support you.
 3. One product for sale, once per day.  The rest is marketing you freely share lots of time per day on your social channels.
 
+### Pricing Model
+
+The service we are most like -- but not -- is Patreon.  With Patreon you establish one or more tiers that people subscribe to and pay you monthly.  A major difference here is _nothing you provide with Patreon has resale value_.
+
+Also, the problem with Patreon?  [Subscriptions lead to creator burnout](https://www.google.com/search?q=patreon+subscriptions+creator+burnout) because you always feel beholden to those expecting value in return to allotted money on a monthly basis.
+
+With starbeam.one you can stop issuing at any time without feeling the need to live up to subscribed expectations.  It's on _your_ schedule so the only pressure you have is on _yourself_ -- the way creation should be!
+
+That stated, I would like to forward your attention to the following resources:
+
+1. [1000 True Fans](https://kk.org/thetechnium/1000-true-fans/)
+1. [Daily Paintworks](https://www.amazon.com/Daily-Painting-Creative-Productive-Successful/dp/0770435335)
+1. [Loish's Patreon](https://www.patreon.com/loish )
+
+1,000 True Fans is a foundation of starbeam.one.  It was one of the inspirational groundworks along with Dailypaintworks -- where the goal is to create one painting per day for sale -- that started this endeavor.  The idea is that you find X-number of followers that will pay you Y-number of dollars every year.
+
+Loish is one of the most popular and therefore successful self-publishing artists there are.  I like her not only because she's successful, but because she handles her brand well.  Her Patreon was also dead simple with 1 Tier of $5/mo.  She recently added another tier of $10 to complicate things but we'll stick with that $5 as we're a bunch of newbs compared with her.
+
+#### Pricing
+
+This is a guiding framework and is not meant to be law.  Work with it as you may.  That is what 1,000 True Fans tell you to do as well.
+
+To recap we have the following qualities of our formula:
+
+1. Find X-number of followers who pay Y-dollars per month/year (1k True Fans)
+2. Produce something daily to sell (Daily Paintworks)
+3. Let's use $5 per month ($60/year) as a baseline (Patreon/Loish)
+
+There are 52 weeks in a year.  Typically, you have 2 weeks of vacation and there are 2 other weeks (give or take) of holidays.
+
+That leaves 48 weeks.  Take that $5/mo for a whole year and that gets you $60.  
+
+Take that $60 and divide it by 48 weeks and that gets you $1.25 per week (per user per product)
+
+There are 5 working days in a week (Monday, Tuesday, Wednesday, Thursday, Friday).  Take that $1.25 per week and divide it by 5.  
+
+That leaves you with $.25 per license sold.
+
+**This is why our default price for our product definitions is .25 Flares.** ([where 1 Flare = $1USD](https://github.com/StarbeamOne/home/wiki/Glossary ))
+
+From there we can imagine how to scale based on how many collectors we would like to have: if you get 10 collectors that buy a license from you every day, that is $2.50/day, 100 collectors is $25/day, and so on.
+
 ### Limits?
 
 Right now there are no limits imposed on the starbeam.one Alpha.  That means if you issued and listed a product yesterday and it has remaining licenses available, you can issue and sell a new product today, and tomorrow, and so on.  You can currently have unlimited amount of products issued concurrently with unsold licenses. Additionally, you can issue multiple products in one day if you would like.
