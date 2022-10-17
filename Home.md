@@ -3,3 +3,21 @@ Welcome to the starbeam.one wiki!
 I spent a few hours looking for wiki systems but I am familiar with GitHub and for now what's important is to have something to point people we're trying to onboard to have some basic questions answered.  So, welcome to the starbeam.one wiki!  We hope to document a few things here. 😁🤞✌
 
 - @Mike-E-angelo
+
+[Our Glossary currently goes over some key concepts.](https://github.com/StarbeamOne/home/wiki/Glossary)
+
+## Artists
+
+If you are an artist and want to get onboarded, do the following:
+
+1. Read [this](https://github.com/StarbeamOne/home/wiki/Micropublishing)
+2. [Watch this](https://youtu.be/8SQJrEwJ27E)
+3. [Jump on our Discord and ask any remaining questions](https://discord.com/invite/MFubTNt4Ph) 👍
+
+## Collectors
+
+If you are a collector and want to get onboarded, do the following:
+
+1. [Read this](https://alpha.starbeam.one/campaigns/specials/collectors/early)
+2. [Watch this](https://youtu.be/zo05cCnefL0)
+3. [Jump on our Discord and ask any remaining questions](https://discord.com/invite/MFubTNt4Ph) 👍
