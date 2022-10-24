@@ -2,7 +2,7 @@ The thought is to introduce a new concept that acts like a currency, but with a 
 
 In order to issue a license, you need to have Plasma to do so.  Every publisher starts with 1.25 Plasma and that represents a total of 1.25 Flare in total inventory that they can issue and sell.  If they choose to price their product at .25 Flare ([the recommended price point for product on starbeam.one](https://github.com/StarbeamOne/home/wiki/Micropublishing)) then they can start out selling licenses on starbeam.one by issuing 1 license per day for a total of five licenses across 5 separate products (i.e., 1 working week).  
 
-Note that if all Plasma is utilized, then no new licenses can be created and issued.  The publisher will have to recall an existing issuance to regain Plasma so that they can create a new issuance and publish licenses (more below).
+Note that if all a publisher's Plasma is utilized, then no new licenses can be created and issued by that publisher.  The publisher will have to recall an existing issuance to regain Plasma so that they can create a new issuance and publish licenses (more below).
 
 ## Initial Values
 
