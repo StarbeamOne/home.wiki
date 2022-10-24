@@ -22,7 +22,7 @@ What happens when you run out of Plasma?  You cannot issue any more licenses for
 
 ### v1 Exception
 
-For v1 of this system, _recalls will not be necessary_.  Accounts will have a minimum value of .25 Plasma at all times, meaning with the 1-product-per-day limit they at least be able to publish at least 1 license per day at .25 Flare.  This is to help out new publishers and keep them from getting stuck.  
+For v1 of this system, _recalls will not be necessary_.  Accounts will have a minimum value of .25 Plasma at all times, meaning with the 1-product-per-day limit they at least be able to publish at least 1 license per day at .25 Flare.  This is to help out new publishers and keep them from getting "stuck" from being locked out due to issuing all their Plasma.  
 
 In future versions, recalls will be required to regain utilized Plasma if a publisher does not have enough Plasma to publish.
 
