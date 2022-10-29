@@ -1,8 +1,6 @@
 starbeam.one operates from a publishing model, and part of that is this concept of _packaging_.
 
-Think of [a compact disc (CD)](https://en.wikipedia.org/wiki/Compact_disc) back in the day:
-
-When you purchased a CD you not only purchased the disc the music was pressed on, but the packaging around it, known as the jewel case:
+Think of [a compact disc (CD)](https://en.wikipedia.org/wiki/Compact_disc) back in the day.  When you purchased a CD you not only purchased the disc the music was pressed on, but the packaging around it, known as the jewel case:
 
 ![](https://www.cdunity.com/wp-content/uploads/2019/08/20190807_170716-WEB.jpg)
 
