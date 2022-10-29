@@ -37,7 +37,7 @@ where:
 
 #### Example:
 
-Below is the actual prompt I used for the cover to work demonstrated above (`Stain`)
+Below is the actual prompt I used for the cover [to the work demonstrated above](https://alpha.starbeam.one/market/products/2cb4d86d-e741-476a-f4d5-08dab92506b4/) (`Stain`)
 
 ```
 https://media.discordapp.net/attachments/1017389793145016450/1035302182121115769/Mike-E_Theres_nothing_left_Its_all_bereft_The_lonely_deeds_of_y_2e255f91-1762-44e2-97bb-90ccce39f3aa.png?width=656&height=656 album cover, stain, intense, techno-renaissance, regal, shiny, metallic, decadent, solid
@@ -58,7 +58,7 @@ where:
 
 #### Example:
 
-Below is the actual prompt I used for the background to the work demonstrated above (`Stain`)
+Below is the actual prompt I used for the background [to the work demonstrated above](https://alpha.starbeam.one/market/products/2cb4d86d-e741-476a-f4d5-08dab92506b4/) (`Stain`)
 
 ```
 https://media.discordapp.net/attachments/1017389793145016450/1035302182121115769/Mike-E_Theres_nothing_left_Its_all_bereft_The_lonely_deeds_of_y_2e255f91-1762-44e2-97bb-90ccce39f3aa.png?width=656&height=656 background wallpaper, stain, intense, techno-renaissance, regal, decadent --ar 16:9
