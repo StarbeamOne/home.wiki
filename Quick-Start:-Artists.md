@@ -18,6 +18,15 @@ Hopefully, if everything goes correctly you will be promoted and you will see a 
 
 ![image](https://user-images.githubusercontent.com/2931376/201172612-d005c5d9-9376-42c9-ab26-8181160d91f1.png)
 
+### Create a New Issuance
+
+starbeam.one follows a publishing model.  This means you issue a batch of licenses for sale, and this "batch" is called an issuance.  Each issuance can have one or more licenses in it.  [Find out more in our Micropublishing page.](https://github.com/StarbeamOne/home/wiki/Micropublishing)
+
+Each account starts out with enough capacity to issue one license per day for a full working week (five days).  As you prove you can sell these licenses, your capacity increases.  [Find out more on our capacity page.](https://github.com/StarbeamOne/home/wiki/Plasma)
+
+#### Steps to Create a New Issuance
+
+1.
 
 Video Walkthrough:
 We also have a video where Mike-E-angelo walks you through the process.  It's a little older but most of it holds:
