@@ -8,7 +8,7 @@ I spent a few hours looking for wiki systems but I am familiar with GitHub and f
 
 # Quick Start
 
-## Heads-up Display (HUD)
+### Heads-up Display (HUD)
 
 To help get you oriented, everything in starbeam.one is predicated on the HUD (heads-up display):
 
