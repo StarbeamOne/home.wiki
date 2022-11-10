@@ -6,6 +6,21 @@ I spent a few hours looking for wiki systems but I am familiar with GitHub and f
 
 [Our Glossary currently goes over some key concepts.](https://github.com/StarbeamOne/home/wiki/Glossary)
 
+# Quick Start
+
+## Heads-up Display (HUD)
+
+To help get you oriented, everything in starbeam.one is predicated on the HUD (heads-up display):
+
+![image](https://user-images.githubusercontent.com/2931376/201157319-be39b1b0-74df-46b6-8866-61dd364b488c.png)
+
+1. Account - This will take you to your user account
+2. Notifications - Any notifications you may have in the system may be found here
+3. Account (Flares) - Flares are the currency of starbeam.one.  This shows you how many you have and takes you to your account to manage them (i.e., buy more or withdraw them)
+4. StarVault™ - This is your collection of licenses that allow you to view the content you have purchased on starbeam.one
+5. Menu - Navigation menu for the site
+6. Help - This takes you here to this wiki ... how meta!
+
 ## Artists
 
 If you are an artist and want to get onboarded, do the following:
