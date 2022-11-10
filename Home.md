@@ -6,7 +6,7 @@ I spent a few hours looking for wiki systems but I am familiar with GitHub and f
 
 [Our Glossary currently goes over some key concepts.](https://github.com/StarbeamOne/home/wiki/Glossary)
 
-# Quick Start
+## Quick Start
 
 ### Heads-up Display (HUD)
 
