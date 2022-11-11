@@ -16,7 +16,7 @@ When you create your starbeam.one user profile using Twitter, it's a common user
 
 Hopefully, if everything goes correctly you will be promoted and you will see a screen such as the following.  Note that your Heads-up Display (HUD) has a briefcase (because you mean business!) which will take you to your marketplace profile (this screen) at any time:
 
-![image](https://user-images.githubusercontent.com/2931376/201172612-d005c5d9-9376-42c9-ab26-8181160d91f1.png)
+![image](https://user-images.githubusercontent.com/2931376/201396521-5d9d8797-f3eb-4877-be50-5bfdf35cb5ed.png)
 
 ### Create a New Issuance
 
