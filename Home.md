@@ -32,7 +32,7 @@ To help get you oriented, everything in starbeam.one is predicated on the HUD (h
 If you are an artist and want to get onboarded, do the following:
 
 1. Read [this](https://github.com/StarbeamOne/home/wiki/Micropublishing)
-2. [Watch this](https://youtu.be/8SQJrEwJ27E)
+2. [Follow this](https://github.com/StarbeamOne/home/wiki/Quick-Start:-Artists)
 3. [Jump on our Discord and ask any remaining questions](https://discord.com/invite/MFubTNt4Ph) 👍
 
 ## Collectors
