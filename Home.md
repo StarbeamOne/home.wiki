@@ -16,7 +16,7 @@ To help get you oriented, everything in starbeam.one is predicated on the HUD (h
 
 1. Click this to visit your user profile.  If you are unauthenticated it will ask you to sign in with an authenticator.  If you are an artist select a public authenticator (Twitter is recommended).
 
-After you authenticate, all sorts of icons appear in your HUD:
+**After you authenticate**, all sorts of icons appear in your HUD:
 
 ![image](https://user-images.githubusercontent.com/2931376/201157319-be39b1b0-74df-46b6-8866-61dd364b488c.png)
 
