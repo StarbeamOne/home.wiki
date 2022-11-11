@@ -24,7 +24,7 @@ starbeam.one follows a publishing model.  This means you issue a batch of licens
 
 Each account starts out with enough capacity to issue one license per day for a full working week (five days).  As you prove you can sell these licenses, your capacity increases.  [Find out more on our capacity page.](https://github.com/StarbeamOne/home/wiki/Plasma)
 
-#### What Exactly Are Web Building?
+#### What Exactly Are We Building?
 
 Every issuance is a collection of licenses that allow the collectors that purchase them to access the content you create below.  For every license generated in an issuance, a corresponding website is also generated with it based on the properties you define below.  Since you cannot see the content until you purchase it, it is impossible to see what it looks like.  However, for demonstration purposes, screenshots have been taken of a product for your review here:
 
@@ -56,10 +56,20 @@ To create an issuance we must first create the definition is that used to define
 4. Enter in Welcome/Introduction text (this is shown above how it is used).  This is not required but it adds a nice touch to your collectors when they view it. <br /> ![image](https://user-images.githubusercontent.com/2931376/201350454-6131a4da-9f52-420a-aaf7-36598765bb3c.png)
 5. Define your Cover and Background.  **These are not required** but again add a nice touch for your users when they view your product.  *If you do not provide a cover/background one will be provided for you*.  [Please see this article](https://github.com/StarbeamOne/home/wiki/Covers-and-Backgrounds:-Creating-Product-Assets) on how you can have AI generate cover + background for you. <br /> 
 ![image](https://user-images.githubusercontent.com/2931376/201350784-a92d88f3-d56b-44d4-be58-b489544bc7ca.png)
+6. Select Image as your Content Template type <br /> 
+![image](https://user-images.githubusercontent.com/2931376/201351321-507f6791-fb7e-4f03-88e3-c28f2dc3eb09.png)
+7. Provide the Featured Image.  This is the image that you are selling.  No one can see this image unless they purchase a license for you.  Upon providing this image, a watermarked version is added automatically for you to your Storefront Files (advanced concept explored elsewhere) <br /> ![image](https://user-images.githubusercontent.com/2931376/201351592-1a97782d-0fbd-48f9-801e-ba23f3376071.png)
+8. Now all your properties are assigned to your printing plate, and they are now ready to be loaded into your personal printing press. Click `Review + Publish...` <br /> 
+![image](https://user-images.githubusercontent.com/2931376/201351818-9283bf12-471d-460d-9563-d1adc6dd2787.png)
+9. You are now in the `Create Inventory` view and your printing plate has been loaded into your personal printing press.  Review the values to make sure everything looks OK.  Of note is Price and Quantity.  You are welcome to modify these but *it is strongly recommended to leave these to default values*.  We provide you as a starting starbeam.one artist enough capacity to sell one license per day for five working days.  Once you prove you sell this one license consistently you get promoted to two licenses, and so on.  [More details are found here](https://github.com/StarbeamOne/home/wiki/Plasma). <br /> 
+![image](https://user-images.githubusercontent.com/2931376/201352724-57350dc8-fc9d-4a3a-ab8f-c57b62ed0d1e.png)
+10. If everything looks OK, scroll to bottom and click `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/201352894-ee9e33f4-5fd8-477f-9e0f-72c015005c4d.png)
+11. Now you are in the final step!  ALMOST THERE.  After some seconds a `Preview` button will be displayed to you to allow you to view exactly what a collector sees when they purchase a license and view your product. **Click this and review the product to make sure it looks like what you expect it.** <br /> ![image](https://user-images.githubusercontent.com/2931376/201353234-705cedd1-4479-4527-a71d-289f205f2558.png)
+12. Double-check price + quantity to ensure it is as expected.  If so, click `Confirm & Publish`! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
+13. Select `OK` on the confirmation <br /> ![image](https://user-images.githubusercontent.com/2931376/201353572-029729bd-8438-4dcc-9798-40c1704cdef2.png)
+14. After some time, you will see the results of your issuance.  Hopefully, it will be successful! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353847-0d0e185f-687f-4815-a226-d105936d4399.png)
 
-
-
-
+Congratulations on your issuance! 🥳🎉
 
 
 ### Video Walkthrough
