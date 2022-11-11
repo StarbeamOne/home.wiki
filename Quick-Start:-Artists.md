@@ -1,4 +1,4 @@
-# Quick Start: So You Want to Be an Artist?
+## Quick Start: So You Want to Be an Artist?
 
 So you want to be an artist?  This is how you do so on starbeam.one:
 
