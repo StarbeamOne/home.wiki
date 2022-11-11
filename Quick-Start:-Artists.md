@@ -71,6 +71,9 @@ To create an issuance we must first create + complete the definition is that use
 
 Congratulations on your issuance! 🥳🎉
 
+### Questions?
+
+Any remaining questions?  [Hop onto our Discord](https://discord.com/invite/MFubTNt4Ph) and we'll get them answered for you.
 
 ### Video Walkthrough
 We also have a video where Mike-E-angelo walks you through the process.  It's a little older but most of it holds today:
