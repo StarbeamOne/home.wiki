@@ -26,7 +26,9 @@ Each account starts out with enough capacity to issue one license per day for a 
 
 #### What Exactly Are We Building?
 
-Every issuance is a collection of licenses that allow the collectors that purchase them to access the content you create below.  For every license generated in an issuance, a corresponding website is also generated with it based on the properties you define below.  Since you cannot see the content until you purchase it, it is impossible to see what it looks like.  However, for demonstration purposes, screenshots have been taken of a product for your review here:
+Every issuance is a collection of licenses that allow the collectors that purchase them to access the content you create below.  For every license generated in an issuance, a corresponding website is also generated with it based on the properties you define below.  Since you cannot see the content until you purchase it, it is impossible to see what it looks like unless your purchase it.  However, as part of the publishing process (below), you will have the opportunity to preview the product before you publish it.
+
+Additionally, for demonstration purposes and as a primer, screenshots have been taken of a finished generated product for your review here:
 
 https://twitter.com/Mike_E_angelo/status/1591025536964251648
 
