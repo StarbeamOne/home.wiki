@@ -81,9 +81,10 @@ If all of this is mumbo jumbo to you and you want to override price + quantity. 
 
 1. From the Review screen above, scroll down until you see the `Back` button and press it. 
 ![image](https://user-images.githubusercontent.com/2931376/202543343-7f9e6f5b-2619-462e-8517-afaa883ddba7.png) <br />
-1. Press the `Override` button <br /> ![image](https://user-images.githubusercontent.com/2931376/201352724-57350dc8-fc9d-4a3a-ab8f-c57b62ed0d1e.png)
-1. Assign desired values.
-1. Scroll to the bottom and click `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/201352894-ee9e33f4-5fd8-477f-9e0f-72c015005c4d.png)
+1. Press the `Override` button <br /> ![image](https://user-images.githubusercontent.com/2931376/202544260-689a4ebb-4433-4698-a6b2-ff5f1e87bc57.png)
+1. Assign desired values.  If you'd like to revert back to recommended values, press `Use Recommended` <br /> 
+![image](https://user-images.githubusercontent.com/2931376/202544450-482c023b-b249-4572-b5a1-7bd2044f0423.png)
+1. Scroll to the bottom and press `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/202544601-dbc97279-bc7a-4738-8d73-f76df6cfb3ab.png)
 1. Scroll to `Confirm & Publish` and press it <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
 1. Select `OK` on the confirmation <br /> ![image](https://user-images.githubusercontent.com/2931376/201353572-029729bd-8438-4dcc-9798-40c1704cdef2.png)
 1. After some time, you will see the results of your issuance.  Hopefully, it will be successful! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353847-0d0e185f-687f-4815-a226-d105936d4399.png)
