@@ -60,10 +60,10 @@ To create an issuance we must first create + complete the definition is that use
 ![image](https://user-images.githubusercontent.com/2931376/201350784-a92d88f3-d56b-44d4-be58-b489544bc7ca.png)
 1. Provide the Featured Image.  This is the image that you are selling.  No one can see this image unless they purchase a license for you.  Upon providing this image, a watermarked version is added automatically for you to your Storefront Files (advanced concept explored elsewhere) <br /> 
 ![image](https://user-images.githubusercontent.com/2931376/201491214-b5e809fe-bb8c-4a6f-a261-f285c0e3d8f9.png)
-1. All your properties are now assigned to your printing plate and are ready to be loaded into your personal printing press. Click `Review + Publish...` <br /> 
+1. All your properties are now assigned to your printing plate and are ready to be loaded into your personal printing press. Press `Review + Publish...` <br /> 
 ![image](https://user-images.githubusercontent.com/2931376/201351818-9283bf12-471d-460d-9563-d1adc6dd2787.png)
-1. Now you are in the final step!  [ALMOST THERE](https://www.youtube.com/watch?v=nbhGuuOoYAI).  After some seconds, a `Preview` button will be displayed to you to allow you to view exactly what a collector sees when they purchase a license and view your product. **Click this and review the product to make sure it looks like what you expect it.** <br /> ![image](https://user-images.githubusercontent.com/2931376/201353234-705cedd1-4479-4527-a71d-289f205f2558.png)
-1. Double-check price + quantity to ensure it is as expected.  If so, click `Confirm & Publish`! (if not, skip to next section) <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
+1. Now you are in the final step!  [ALMOST THERE](https://www.youtube.com/watch?v=nbhGuuOoYAI).  After some seconds, a `Preview` button will be displayed to you to allow you to view exactly what a collector sees when they purchase a license and view your product. **Press this and review the product to make sure it looks like what you expect it.** <br /> ![image](https://user-images.githubusercontent.com/2931376/201353234-705cedd1-4479-4527-a71d-289f205f2558.png)
+1. Double-check price + quantity to ensure it is as expected.  If so, press `Confirm & Publish`! (if not, skip to next section) <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
 1. Select `OK` on the confirmation <br /> ![image](https://user-images.githubusercontent.com/2931376/201353572-029729bd-8438-4dcc-9798-40c1704cdef2.png)
 1. After some time, you will see the results of your issuance.  Hopefully, it will be successful! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353847-0d0e185f-687f-4815-a226-d105936d4399.png)
 
@@ -85,7 +85,7 @@ If all of this is mumbo jumbo to you and you want to override price + quantity. 
 1. Assign desired values.  If you'd like to revert back to recommended values, press `Use Recommended` <br /> 
 ![image](https://user-images.githubusercontent.com/2931376/202544450-482c023b-b249-4572-b5a1-7bd2044f0423.png)
 1. Scroll to the bottom and press `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/202544601-dbc97279-bc7a-4738-8d73-f76df6cfb3ab.png)
-1. Scroll to `Confirm & Publish` and press it <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
+1. Scroll to `Confirm & Publish`, first double-checking price + quantity, and if correct press the big button <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
 1. Select `OK` on the confirmation <br /> ![image](https://user-images.githubusercontent.com/2931376/201353572-029729bd-8438-4dcc-9798-40c1704cdef2.png)
 1. After some time, you will see the results of your issuance.  Hopefully, it will be successful! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353847-0d0e185f-687f-4815-a226-d105936d4399.png)
 
