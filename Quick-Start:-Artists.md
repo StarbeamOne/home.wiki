@@ -62,15 +62,33 @@ To create an issuance we must first create + complete the definition is that use
 ![image](https://user-images.githubusercontent.com/2931376/201491214-b5e809fe-bb8c-4a6f-a261-f285c0e3d8f9.png)
 1. All your properties are now assigned to your printing plate and are ready to be loaded into your personal printing press. Click `Review + Publish...` <br /> 
 ![image](https://user-images.githubusercontent.com/2931376/201351818-9283bf12-471d-460d-9563-d1adc6dd2787.png)
-1. You are now in the `Create Inventory` view and your printing plate has been loaded into your personal printing press.  Review the values to make sure everything looks OK.  Of note is price and quantity which are determined by `Capacity` [more details are found here](https://github.com/StarbeamOne/home/wiki/Plasma).  You are welcome to modify these but *it is strongly recommended to leave these to default values*.  We provide you as a starting starbeam.one artist enough capacity to sell one license per day for five working days.  Once you prove you sell this one license consistently you get promoted to two licenses, and so on. <br /> 
-![image](https://user-images.githubusercontent.com/2931376/201352724-57350dc8-fc9d-4a3a-ab8f-c57b62ed0d1e.png)
-1. If everything looks OK, scroll to bottom and click `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/201352894-ee9e33f4-5fd8-477f-9e0f-72c015005c4d.png)
 1. Now you are in the final step!  [ALMOST THERE](https://www.youtube.com/watch?v=nbhGuuOoYAI).  After some seconds, a `Preview` button will be displayed to you to allow you to view exactly what a collector sees when they purchase a license and view your product. **Click this and review the product to make sure it looks like what you expect it.** <br /> ![image](https://user-images.githubusercontent.com/2931376/201353234-705cedd1-4479-4527-a71d-289f205f2558.png)
-1. Double-check price + quantity to ensure it is as expected.  If so, click `Confirm & Publish`! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
+1. Double-check price + quantity to ensure it is as expected.  If so, click `Confirm & Publish`! (if not, skip to next section) <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
 1. Select `OK` on the confirmation <br /> ![image](https://user-images.githubusercontent.com/2931376/201353572-029729bd-8438-4dcc-9798-40c1704cdef2.png)
 1. After some time, you will see the results of your issuance.  Hopefully, it will be successful! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353847-0d0e185f-687f-4815-a226-d105936d4399.png)
 
 Congratulations on your first issuance! 🥳🎉✨
+
+### How To Modify Price + Quantity (Advanced)
+
+As this is a quick start, many details have been omitted.  One of these is price + quantity, [which is covered in detail on this page](https://github.com/StarbeamOne/home/wiki/Plasma).  **Be sure to read this before continuing.**
+
+_It is highly recommended you leave price + quantity to default values and allow the system to determine these for you._  It does this first by averaging your last five days (or issuances) of sales and adding one to this number.  It then checks to see if you have enough capacity for this and suggests this number as a quantity.
+
+For instance, let's say you've sold 10 licenses in the past five days.  This is an average of 2 licenses per day at .25 Flares and the suggested target will be 3 licenses at .25 Flares.  The next step is to look at your capacity and if you have enough to sell 3 for five days at .25 Flares, so a capacity of 3.75 Plasma will be required.  If you have this or more, then a quantity of 3 will be suggested.  If not, then 2 (or even 1 if capacity is low) will then be suggested.
+
+If all of this is mumbo jumbo to you and you want to override price + quantity.  You can do so below.  **Note that this is not recommended** but is there in case you need it.
+
+1. From the Review screen above, scroll down until you see the `Back` button and press it. 
+![image](https://user-images.githubusercontent.com/2931376/202543343-7f9e6f5b-2619-462e-8517-afaa883ddba7.png) <br />
+1. Press the `Override` button <br /> ![image](https://user-images.githubusercontent.com/2931376/201352724-57350dc8-fc9d-4a3a-ab8f-c57b62ed0d1e.png)
+1. Assign desired values.
+1. Scroll to the bottom and click `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/201352894-ee9e33f4-5fd8-477f-9e0f-72c015005c4d.png)
+1. Scroll to `Confirm & Publish` and press it <br /> ![image](https://user-images.githubusercontent.com/2931376/201353455-80537e1a-ffb7-4c19-81f8-14223deb20b1.png)
+1. Select `OK` on the confirmation <br /> ![image](https://user-images.githubusercontent.com/2931376/201353572-029729bd-8438-4dcc-9798-40c1704cdef2.png)
+1. After some time, you will see the results of your issuance.  Hopefully, it will be successful! <br /> ![image](https://user-images.githubusercontent.com/2931376/201353847-0d0e185f-687f-4815-a226-d105936d4399.png)
+
+Congratulations on your issuance! 🥳🎉✨
 
 ### Questions?
 
