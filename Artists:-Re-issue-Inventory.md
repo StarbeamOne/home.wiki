@@ -13,6 +13,8 @@ By and large, a re-issuance will occur for the first scenario.  That is, usually
 
 1. Press on the briefcase in your HUD (heads-up display) because you mean business <br /> ![image](https://user-images.githubusercontent.com/2931376/201347441-1905d58e-831b-4c2f-be9c-0478242f1bcb.png)
 1. Press `... Re-issue`: <br /> ![image](https://user-images.githubusercontent.com/2931376/201398515-2985823f-faf6-4e11-adb5-5016784abd6d.png)
+1. Select one of the presented items by pressing its image or title. <br />
+![image](https://user-images.githubusercontent.com/2931376/203525923-a36cbe72-6e9b-473e-9213-05afdea00f54.png)
 1. You are now in the `Create Inventory` view and your printing plate has been loaded into your personal printing press.  Review the values to make sure everything looks OK.  Of note is price and quantity which are determined by `Capacity` [more details are found here](https://github.com/StarbeamOne/home/wiki/Plasma).  You are welcome to modify these but *it is strongly recommended to leave these to default values*.  We provide you as a starting starbeam.one artist enough capacity to sell one license per day for five working days.  Once you prove you sell this one license consistently you get promoted to two licenses, and so on. <br /> 
 ![image](https://user-images.githubusercontent.com/2931376/201352724-57350dc8-fc9d-4a3a-ab8f-c57b62ed0d1e.png)
 1. If everything looks OK, scroll to bottom and click `Review`. <br /> ![image](https://user-images.githubusercontent.com/2931376/201352894-ee9e33f4-5fd8-477f-9e0f-72c015005c4d.png)
