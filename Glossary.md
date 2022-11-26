@@ -78,33 +78,3 @@ For the starbeam.one alpha, there are two activities that a license allows:
 Storefront is the location where an issuance is sold.  It is provided to the artist by the starbeam.one publishing process when a publishing occurs and an issuance is created.  A website is created for the issuance and prospective collectors can visit to learn of pertinent information and to make a purchase.
 
 Example: [The very first storefront ever created on starbeam.one](https://alpha.starbeam.one/market/products/8ab03271-8f6d-4642-67a9-08da488dc993)
-
-### Waves
-
-Waves are a way of organizing an issuance.  The model behind starbeam.one is a publishing model, where every artist gets their own personal printing press.  If you can imagine having a printing press that (ultimately) produces 10,000s or even 100,000s of items, you might want to have a way of segregating and organizing that batch so that if you pick a single license out of that set, you have a better way of referencing which one it is out of the entire lot.
-
-Waves are a way of doing this.
-
-Quite simply, a wave indicates how many zeros there are in the set of a given release:
-
-- Wave 1 is 1
-- Wave 2 is 10
-- Wave 3 is 100
-- Wave 4 is 1000
-- Wave 5 is 10000
-
-And so on, you can also use letters:
-
-- Wave A is 1
-- Wave B is 10
-- Wave C is 100
-- Wave D is 1000
-- Wave E is 10000
-
-As a way to describe a set of licenses, Waves can be used to denote the "strength" (size) of an issuance, but also the location of a license within an issuance.
-
-Examples: 
-- You release 75 licenses, so that's a Wave C release as that last license (75) falls in Wave C
-- Picking arbitrary license 35/75 (35 out of 75) is also Wave C
-- License 7/75 is Wave B
-- 1/75 is Wave A
