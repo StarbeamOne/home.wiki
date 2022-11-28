@@ -8,6 +8,8 @@ RDL stands for Resalable Digital License, which is the 100%-centralized equivale
 
 To me, the novelty that NFTs introduced is _resale value_.  Digital licenses have been around since as old as software itself.  Usually, when you sell "something" via software, it usually involves a (digital) license of sorts.  What's been missing up until NFTs, however, is the quality of _resale_ and reselling one of these licenses to another party on a provided market.
 
+### You Don't Need a Blockchain
+
 NFTs introduced this quality of resale but then also tied along this whole blockchain apparatus which many people find complicated, and perhaps even unnecessary.
 
 Along such lines, starbeam.one simply asks: "hey, why don't we keep the resale thing, ditch the blockchain, and see how that goes?"
