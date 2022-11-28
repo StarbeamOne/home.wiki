@@ -12,13 +12,13 @@ To me, the novelty that NFTs introduced is _resale value_.  Digital licenses hav
 
 NFTs introduced this quality of resale but then also tied along this whole blockchain apparatus which many people find complicated, and perhaps even unnecessary.
 
-Along such lines, starbeam.one simply asks: "hey, why don't we keep the resale thing, ditch the blockchain, and see how that goes?"
+Along such lines, [starbeam.one](https://alpha.starbeam.one) simply asks: "hey, why don't we keep the resale thing, ditch the complicated blockchain, and see how that goes?"
 
 ## Benefits
 
 Here are several identified benefits and differentiating factors RDLs have over NFTs:
 
-1. **Protected Content.**  This is probably the biggest.  By default, content you purchase on starbeam.one cannot be viewed until you have purchased an RDL to view it.  Much like a traditional (non-resalable) license, the RDL acts as a key to access the content that the artist wants you to view.  **In contrast, NFT's are publicly exposed and crawlable.**  This design flaw makes NFTs exploitable by projects such as [NFT Bay](https://thenftbay.org/) which simply allow you to browse and subsequently download+store the assets being sold.
+1. **Protected Content.**  This is probably the biggest.  By default, content you purchase on [starbeam.one](https://alpha.starbeam.one) cannot be viewed until you have purchased an RDL to view it.  Much like a traditional (non-resalable) license, the RDL acts as a key to access the content that the artist wants you to view.  **In contrast, NFT's are publicly exposed and crawlable.**  This design flaw makes NFTs exploitable by projects such as [NFT Bay](https://thenftbay.org/) which simply allow you to browse and subsequently download+store the assets being sold.
 2. **Stable prices and subsequent earnings.**  RDLs are not associated or bound to a volatile, unregulated asset that can be traded (and manipulated) on a public exchange.  It is tied to a virtual currency -- [The Flare](https://github.com/StarbeamOne/home/wiki/Glossary#flare) -- which is simply a fancy way of saying a digital USD dollar.  The price never fluctuates (except for inflation 😁), which means when you sell something then you realize that value in a completely stable manner.  This makes both prices and the subsequent earnings stable and predictable over time.
 3. **Reversible Transactions**  With a centralized design, there is total control over the transactions that occur within the system.  This means that when something bad happens ([which turns out that it happens quite a lot in the NFT space](https://twitter.com/RickyODonnell79/status/1597011762611900416)), it can be reversed.  With a decentralized design, this is not possible and is a major reason why NFTs are constantly bombarded with scams/spam to steal your value from you.
 
