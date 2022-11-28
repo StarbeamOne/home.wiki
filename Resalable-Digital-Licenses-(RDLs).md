@@ -1,6 +1,6 @@
 -- by [Mike-E-angelo](https://github.com/Mike-E-angelo)
 
-RDL?  No, not a Romanian Deadlift as a former colleague recently joked (a good attempt, I admit).
+RDL?  No, not a [Romanian Deadlift](https://en.wikipedia.org/wiki/Deadlift#Deadlift_variations) as a former colleague recently joked (a good attempt, I admit).
 
 RDL stands for Resalable Digital License, which is the 100%-centralized equivalent of an NFT (non-fungible token).  Where did I get it from?  I made it up.  Well sort of.  Since what we are selling here does not involve a blockchain or any of its technology/design, I wanted a more succinct and direct term to describe what it is that is being sold.
 
