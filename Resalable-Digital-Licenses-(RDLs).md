@@ -33,3 +33,5 @@ Non-fungible Token
 Notice first the negation `non-`.  This is *cognitive debt*.  Even though you are wrapping this in an acronym, every time you state this "thing" you are asking someone to first think of something ("fungible") and then think of "_not that._"  Seems a bit inefficient, doesn't it?  This is one of the reasons I set out to rename this thing that is being sold, being as direct and explicit as possible.
 
 There is also the matter of `fungible`.  *What does that mean?  As in fungus?  Mushrooms?  **Are drugs involved?***  Based on the irrationality we see in the resulting market and usage of this thing, it seems and feels quite possible that this is the case.
+
+In conclusion, stay off the drugs and stick with the RDLs kids. ✌
